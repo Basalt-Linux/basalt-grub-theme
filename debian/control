@@ -1,0 +1,14 @@
+Source: basalt-grub-theme
+Section: admin
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://github.com/Basalt-Linux/basalt-grub-theme
+
+Package: basalt-grub-theme
+Architecture: all
+Depends: ${misc:Depends}, grub-common
+Description: Basalt Linux GRUB boot theme
+ Light GRUB menu theme with a blurred Basalt wallpaper
+ background, installed to /boot/grub/themes/basalt.
