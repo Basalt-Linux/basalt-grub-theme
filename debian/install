@@ -1,1 +1,1 @@
-themes/*	boot/grub/themes
+grub.d/*	etc/default/grub.d
