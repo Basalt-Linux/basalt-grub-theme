@@ -1,4 +1,4 @@
-basalt-grub-theme (1.0) trixie; urgency=medium
+basalt-grub-theme (2.0) trixie; urgency=medium
 
   * Initial release: plain GRUB menu colours, no theme.
 
