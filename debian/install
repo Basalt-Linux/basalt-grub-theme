@@ -1,1 +1,1 @@
-grub.d/*	etc/default/grub.d
+grub.d/06_basalt	etc/grub.d

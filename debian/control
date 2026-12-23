@@ -10,5 +10,6 @@ Package: basalt-grub-theme
 Architecture: all
 Depends: ${misc:Depends}, grub-common
 Description: Basalt Linux plain GRUB menu settings
- Plain GRUB menu colours with no theme and no background picture,
- installed to /etc/default/grub.d.
+ Plain black GRUB menu colours with no theme and no background
+ picture, installed as /etc/grub.d/06_basalt so it overrides the
+ Debian blue theme from 05_debian_theme.

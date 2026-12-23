@@ -1,3 +1,9 @@
+basalt-grub-theme (2.1) trixie; urgency=medium
+
+  * Plain black GRUB menu via /etc/grub.d/06_basalt.
+
+ -- Basalt Linux  Wed, 23 Dec 2026 16:50:00 +0500
+
 basalt-grub-theme (2.0) trixie; urgency=medium
 
   * Initial release: plain GRUB menu colours, no theme.
