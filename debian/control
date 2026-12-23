@@ -9,6 +9,6 @@ Homepage: https://github.com/Basalt-Linux/basalt-grub-theme
 Package: basalt-grub-theme
 Architecture: all
 Depends: ${misc:Depends}, grub-common
-Description: Basalt Linux GRUB boot theme
- Plain default GRUB menu theme with no background picture,
- installed to /boot/grub/themes/basalt.
+Description: Basalt Linux plain GRUB menu settings
+ Plain GRUB menu colours with no theme and no background picture,
+ installed to /etc/default/grub.d.
