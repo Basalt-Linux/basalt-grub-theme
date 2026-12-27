@@ -1,0 +1,6 @@
+debian/.debhelper/
+debian/basalt-grub-theme/
+debian/*.substvars
+debian/debhelper-build-stamp
+debian/files
+*.deb
