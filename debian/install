@@ -1,1 +1,8 @@
-grub.d/06_basalt	etc/grub.d
+usr/share/grub/themes/basalt/theme.txt usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/grub-16x9.png usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/grub-4x3.png usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/grub_background.sh usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/select_c.png usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/select_e.png usr/share/grub/themes/basalt/
+usr/share/grub/themes/basalt/select_w.png usr/share/grub/themes/basalt/
+etc/default/grub.d/basalt-themes.cfg etc/default/grub.d/
