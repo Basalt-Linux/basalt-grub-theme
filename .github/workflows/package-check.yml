@@ -1,0 +1,31 @@
+name: Package check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends build-essential debhelper dpkg-dev
+      - name: Build package
+        run: ./debian/rules binary
+      - name: Check package contents
+        run: |
+          ls -l ../basalt-grub-theme_*_all.deb
+          dpkg-deb --contents ../basalt-grub-theme_*_all.deb
+          contents=$(dpkg-deb --contents ../basalt-grub-theme_*_all.deb)
+          echo "$contents" | grep -q 'usr/share/grub/themes/basalt/theme.txt'
+          echo "$contents" | grep -q 'usr/share/grub/themes/basalt/grub-16x9.png'
+          echo "$contents" | grep -q 'usr/share/grub/themes/basalt/grub-4x3.png'
+          echo "$contents" | grep -q 'usr/share/grub/themes/basalt/select_c.png'
+          echo "$contents" | grep -q 'etc/default/grub.d/basalt-themes.cfg'
