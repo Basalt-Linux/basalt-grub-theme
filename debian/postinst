@@ -1,0 +1,22 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = "configure" ]; then
+    # Theme folder where the boot menu can read it before the
+    # system starts. The setting file in /etc/default/grub.d
+    # points the menu at it; entries stay default.
+    mkdir -p /boot/grub/themes/basalt
+    cp /usr/share/grub/themes/basalt/theme.txt \
+        /usr/share/grub/themes/basalt/grub-16x9.png \
+        /usr/share/grub/themes/basalt/grub-4x3.png \
+        /usr/share/grub/themes/basalt/select_c.png \
+        /usr/share/grub/themes/basalt/select_e.png \
+        /usr/share/grub/themes/basalt/select_w.png \
+        /boot/grub/themes/basalt/
+    if command -v update-grub >/dev/null 2>&1; then
+        update-grub || true
+    fi
+fi
+
+#DEBHELPER#
+exit 0
