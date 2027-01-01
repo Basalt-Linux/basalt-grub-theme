@@ -1,3 +1,9 @@
+basalt-grub-theme (3.1) trixie; urgency=medium
+
+  * Use the Basalt background on the loading screen.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 12:45:00 +0500
+
 basalt-grub-theme (3.0) trixie; urgency=medium
 
   * Complete boot menu theme folder with background pictures,

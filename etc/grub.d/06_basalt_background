@@ -1,0 +1,11 @@
+#!/bin/sh
+# Basalt boot background after the default theme script, so the
+# loading screen shows Basalt instead of the base system picture.
+cat <<'EOF'
+if background_image /boot/grub/themes/basalt/grub-16x9.png; then
+  set color_normal=white/black
+  set color_highlight=black/white
+fi
+set gfxpayload=keep
+export gfxpayload
+EOF
